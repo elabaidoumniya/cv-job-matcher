@@ -1,0 +1,30 @@
+Karim EL IDRISSI
+Développeur Web Full Stack
+karim.elidrissi@email.com — Rabat
+
+RÉSUMÉ
+Développeur full stack avec 5 ans d'expérience sur des applications web
+à fort trafic. Rigoureux, autonome, habitué au travail en équipe.
+
+EXPÉRIENCE
+2021 — présent   Développeur Full Stack Senior, Maroc Telecom
+  Développement d'une plateforme client en React et Node.js
+  Conception d'API REST et de microservices
+  Déploiement continu avec GitLab CI et Docker
+  Encadrement de deux développeurs juniors
+
+2019 - 2021   Développeur Back-End, Startup Nexa
+  Développement d'applications en PHP avec le framework Symfony
+  Optimisation de requêtes MySQL
+  Mise en place de tests unitaires
+
+FORMATION
+Diplôme d'ingénieur en génie logiciel, ENSIAS (Bac+5), 2019
+
+COMPÉTENCES
+JavaScript, TypeScript, React, Node.js, PHP, Symfony, HTML, CSS
+MySQL, PostgreSQL, Redis
+Docker, GitLab CI, Linux, Nginx, Git
+Méthodologie Agile / Scrum, TDD
+
+Le tableau de bord interne a été refondu entièrement en 2022.

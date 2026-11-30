@@ -1,0 +1,11 @@
+# Normalise les fins de ligne : le depot est en LF, quel que soit l'OS.
+# Sans ce fichier, un commit depuis Windows reecrit toutes les lignes des
+# fichiers des autres et provoque des conflits sur tout le projet.
+* text=auto eol=lf
+
+# Fichiers binaires : ne jamais y toucher
+*.pdf  binary
+*.docx binary
+*.xlsx binary
+*.png  binary
+*.jpg  binary

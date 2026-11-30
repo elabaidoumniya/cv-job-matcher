@@ -1,27 +1,142 @@
-skill,category
-python,langage
-java,langage
-sql,base de donnees
-javascript,langage
-html,web
-css,web
-docker,devops
-git,outils
-linux,systeme
-machine learning,ia
-deep learning,ia
-nlp,ia
-pandas,data
-numpy,data
-scikit-learn,ia
-tensorflow,ia
-pytorch,ia
-spacy,nlp
-streamlit,web
-fastapi,web
-spring boot,framework
-mysql,base de donnees
-postgresql,base de donnees
-mongodb,base de donnees
-power bi,data
-excel,data
+skill,category,aliases
+python,langage,python3|python 3
+java,langage,java 8|java 11|java17|java 17
+javascript,langage,js|ecmascript|java script
+typescript,langage,ts
+c++,langage,cpp|c plus plus
+c#,langage,csharp|c sharp|.net|dotnet
+php,langage,php8|php 8
+r,langage,langage r|r language
+go,langage,golang
+rust,langage,
+scala,langage,
+kotlin,langage,
+matlab,langage,
+vba,langage,visual basic|visual basic for applications
+bash,langage,shell|shell scripting|script shell|zsh
+html,web,html5|html 5
+css,web,css3|css 3|sass|scss
+react,web,react.js|reactjs|react js
+angular,web,angularjs|angular js
+vue,web,vue.js|vuejs|vue js
+node.js,web,nodejs|node js|node
+django,web,
+flask,web,
+fastapi,web,fast api
+spring,web,spring boot|springboot
+symfony,web,
+laravel,web,
+streamlit,web,
+sql,donnees,requetes sql|langage sql
+mysql,donnees,
+postgresql,donnees,postgres
+oracle,donnees,oracle db|base oracle
+sql server,donnees,sqlserver|ms sql|t-sql|transact-sql
+sqlite,donnees,
+mongodb,donnees,mongo
+redis,donnees,
+elasticsearch,donnees,elastic search|elk
+cassandra,donnees,
+neo4j,donnees,
+nosql,donnees,no sql
+pandas,data science,
+numpy,data science,
+scipy,data science,
+scikit-learn,data science,sklearn|scikit learn
+tensorflow,data science,tensor flow
+pytorch,data science,torch
+keras,data science,
+xgboost,data science,x gboost
+lightgbm,data science,light gbm
+opencv,data science,open cv
+matplotlib,data science,
+seaborn,data science,
+plotly,data science,
+machine learning,data science,apprentissage automatique|ml|apprentissage machine
+deep learning,data science,apprentissage profond|reseaux de neurones|neural networks|reseaux neuronaux
+nlp,data science,traitement du langage naturel|natural language processing|tal
+computer vision,data science,vision par ordinateur
+spacy,data science,spa cy
+nltk,data science,
+transformers,data science,hugging face|huggingface|sentence-transformers|sentence transformers
+llm,data science,large language model|modele de langage|grand modele de langage|gpt|chatgpt
+rag,data science,retrieval augmented generation
+statistiques,data science,statistics|statistique|analyse statistique
+data mining,data science,fouille de donnees
+data visualization,data science,visualisation de donnees|dataviz|data viz
+big data,data science,
+spark,data science,pyspark|apache spark
+hadoop,data science,
+kafka,data science,apache kafka
+airflow,data science,apache airflow
+etl,data science,extract transform load|elt
+power bi,bi,powerbi|power-bi
+tableau,bi,tableau software
+qlik,bi,qlikview|qlik sense
+looker,bi,
+excel,bi,microsoft excel|tableur
+docker,devops,conteneurisation|containerisation
+kubernetes,devops,k8s
+jenkins,devops,
+gitlab ci,devops,gitlab-ci|ci gitlab
+github actions,devops,
+terraform,devops,
+ansible,devops,
+ci/cd,devops,ci cd|integration continue|continuous integration|deploiement continu
+linux,devops,unix|ubuntu|debian|centos
+windows server,devops,
+nginx,devops,
+apache,devops,apache2
+aws,cloud,amazon web services|ec2|s3|lambda aws
+azure,cloud,microsoft azure
+gcp,cloud,google cloud|google cloud platform|bigquery
+cloud computing,cloud,informatique en nuage|infonuagique
+git,outils,github|gitlab|bitbucket|versionnement|controle de version
+jira,outils,
+confluence,outils,
+notion,outils,
+slack,outils,
+figma,outils,
+postman,outils,
+rest api,outils,api rest|restful|api restful|web service|webservice
+graphql,outils,graph ql
+microservices,outils,micro-services|micro services
+agile,methodologie,methode agile|agilite
+scrum,methodologie,
+kanban,methodologie,
+devops,methodologie,
+tdd,methodologie,test driven development|developpement pilote par les tests
+tests unitaires,methodologie,unit testing|unit tests|pytest|junit
+uml,methodologie,modelisation uml
+merise,methodologie,
+gestion de projet,methodologie,project management|chef de projet
+cybersecurite,securite,cybersecurity|securite informatique|security
+rgpd,securite,gdpr|protection des donnees
+cryptographie,securite,cryptography|chiffrement
+pentest,securite,test d'intrusion|penetration testing|ethical hacking
+communication,soft skill,communication ecrite|communication orale
+travail en equipe,soft skill,teamwork|esprit d'equipe|collaboration
+autonomie,soft skill,autonome|travail en autonomie
+rigueur,soft skill,rigoureux|rigoureuse
+esprit d'analyse,soft skill,analytical skills|capacite d'analyse|esprit analytique
+resolution de problemes,soft skill,problem solving|resolution de probleme
+adaptabilite,soft skill,adaptability|capacite d'adaptation
+creativite,soft skill,creativity|creatif
+leadership,soft skill,management d'equipe|encadrement
+anglais,langue,english|anglais courant|anglais technique
+francais,langue,french
+espagnol,langue,spanish
+allemand,langue,german
+arabe,langue,arabic
+jupyter,outils,jupyter notebook|notebook jupyter
+monitoring,devops,supervision|observabilite|observability|monitorer
+infrastructure as code,devops,iac|infra as code
+prometheus,devops,
+grafana,devops,
+snowflake,donnees,
+databricks,donnees,
+dbt,donnees,
+selenium,methodologie,
+ruby,langage,ruby on rails|rails
+swift,langage,
+flutter,web,dart

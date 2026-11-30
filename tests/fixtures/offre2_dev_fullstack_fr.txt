@@ -1,0 +1,29 @@
+Développeur Full Stack JavaScript (H/F) — Rabat
+
+Qui sommes-nous
+Nexora est une société de services spécialisée dans les applications
+métier. Nous recherchons un développeur full stack pour renforcer
+notre équipe produit.
+
+Vos missions
+- Développer les interfaces de notre application en React
+- Concevoir et maintenir les API REST en Node.js
+- Participer à la conception des microservices
+- Écrire des tests unitaires et participer aux revues de code
+- Travailler en méthode Agile (Scrum, sprints de deux semaines)
+
+Compétences requises
+- 3 ans d'expérience minimum en développement web
+- JavaScript et TypeScript
+- React, Node.js
+- HTML, CSS
+- Bases de données relationnelles : PostgreSQL ou MySQL
+- Git, Docker
+- CI/CD (GitLab CI ou GitHub Actions)
+
+Compétences appréciées
+- GraphQL
+- Kubernetes
+- Expérience en TDD
+
+Formation : diplôme d'ingénieur ou master en informatique.

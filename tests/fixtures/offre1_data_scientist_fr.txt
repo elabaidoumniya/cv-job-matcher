@@ -1,0 +1,25 @@
+Offre d'emploi — Data Scientist (H/F)
+Entreprise : Lydec, Casablanca — CDI
+
+Description du poste
+Au sein de la direction data, vous rejoignez une équipe de six personnes
+pour concevoir des modèles prédictifs et industrialiser leur mise en
+production.
+
+Missions
+- Concevoir et entraîner des modèles de machine learning
+- Préparer et nettoyer les données issues de nos bases de production
+- Déployer les modèles sous forme de services conteneurisés
+- Présenter les résultats aux équipes métier
+
+Profil recherché
+- Bac+5 en statistiques, informatique ou data science
+- Expérience de 3 ans minimum sur un poste similaire
+- Maîtrise de Python et des bibliothèques pandas, scikit-learn
+- Bonne pratique du SQL
+- Connaissance de Docker et d'un cloud (AWS ou Azure) appréciée
+- Notions de deep learning et de NLP
+- Anglais technique
+- Esprit d'analyse, autonomie, travail en équipe
+
+Un plus : expérience avec Spark, Airflow ou Kubernetes.

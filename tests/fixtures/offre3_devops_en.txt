@@ -1,0 +1,29 @@
+Job offer — Cloud Infrastructure Engineer (DevOps)
+Company: Brightpath Technologies, remote (UK)
+
+About the role
+We are looking for a cloud infrastructure engineer to help us scale our
+platform. You will work with a team of eight engineers.
+
+Responsibilities
+- Design, build and operate Kubernetes clusters
+- Automate infrastructure with Terraform
+- Maintain and improve our CI/CD pipelines
+- Monitor production systems and respond to incidents
+- Improve the security posture of our cloud environment
+
+Requirements
+- 5 years of experience in a DevOps or SRE role
+- Strong knowledge of AWS
+- Hands-on experience with Docker and Kubernetes
+- Infrastructure as code with Terraform or Ansible
+- Scripting in Python or Bash
+- Linux administration
+- Good communication skills and teamwork
+
+Nice to have
+- Experience with GCP
+- Knowledge of Kafka
+- Cybersecurity background
+
+Education: BSc in computer science or equivalent experience.

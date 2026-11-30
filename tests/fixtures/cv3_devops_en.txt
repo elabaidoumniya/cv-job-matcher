@@ -1,0 +1,30 @@
+Sarah JOHNSON
+Cloud & DevOps Engineer — London, UK
+sarah.johnson@email.com
+
+SUMMARY
+DevOps engineer with 7 years of experience designing and operating cloud
+infrastructure. Strong problem solving skills and a collaborative mindset.
+
+WORK EXPERIENCE
+2020 - present   Senior DevOps Engineer, Fintech Solutions Ltd
+  Designed and maintained Kubernetes clusters on AWS
+  Automated infrastructure provisioning with Terraform and Ansible
+  Built CI/CD pipelines using Jenkins and GitHub Actions
+  Reduced deployment time by 60% through containerisation with Docker
+
+2017 - 2020   Systems Engineer, Northwind Hosting
+  Managed Linux servers and Nginx load balancers
+  Wrote automation scripts in Bash and Python
+  Implemented monitoring and log analysis with Elasticsearch
+
+EDUCATION
+BSc Computer Science, University of Manchester, 2017
+
+TECHNICAL SKILLS
+Cloud: AWS, Azure, Terraform, Ansible
+Containers: Docker, Kubernetes
+CI/CD: Jenkins, GitHub Actions, GitLab CI
+Languages: Python, Bash, Go
+Databases: PostgreSQL, Redis
+Other: Linux, Nginx, Git, Agile, cybersecurity

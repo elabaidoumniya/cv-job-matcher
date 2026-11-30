@@ -1,0 +1,37 @@
+Oumniya BENALI
+Data Scientist junior — Casablanca, Maroc
+oumniya.benali@email.com | 06 12 34 56 78 | linkedin.com/in/obenali
+
+PROFIL
+Jeune diplômée en science des données, 2 ans d'expérience en analyse de
+données et en apprentissage automatique. Passionnée par le traitement du
+langage naturel. Anglais courant.
+
+FORMATION
+2021 - 2023   Master 2 Data Science — Université Mohammed V, Rabat
+2018 - 2021   Licence en Mathématiques et Informatique — Université Hassan II
+
+EXPÉRIENCE PROFESSIONNELLE
+Janvier 2024 - aujourd'hui   Data Scientist — Atlas Analytics
+  • Construction de modèles de machine learning avec scikit-learn et XGBoost
+  • Nettoyage et préparation des données avec pandas et NumPy
+  • Mise en production de modèles via une API REST développée avec FastAPI
+  • Visualisation des résultats sous Power BI pour les équipes métier
+
+Mars 2023 - décembre 2023 (10 mois)   Stage data — OCP Group
+  • Analyse exploratoire de données industrielles en Python
+  • Requêtes SQL sur une base PostgreSQL de 40 millions de lignes
+  • Tableaux de bord de suivi de production
+
+COMPÉTENCES TECHNIQUES
+Langages : Python, SQL, R
+Data science : pandas, NumPy, scikit-learn, TensorFlow, NLP, spaCy
+Bases de données : PostgreSQL, MongoDB
+Outils : Git, Docker, Jupyter, Power BI
+Méthodes : Agile, Scrum, statistiques, data visualization
+
+LANGUES
+Français (langue maternelle), Anglais (courant, TOEIC 890), Arabe
+
+CENTRES D'INTÉRÊT
+Lecture, randonnée, bénévolat associatif
