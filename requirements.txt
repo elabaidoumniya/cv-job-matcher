@@ -1,0 +1,10 @@
+streamlit
+pdfplumber
+python-docx
+spacy
+sentence-transformers
+scikit-learn
+python-dotenv
+langdetect
+pytest
+# Pour le LLM (Personne C), ajouter le SDK choisi : google-generativeai, groq, openai, ...

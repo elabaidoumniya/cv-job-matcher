@@ -1,0 +1,27 @@
+skill,category
+python,langage
+java,langage
+sql,base de donnees
+javascript,langage
+html,web
+css,web
+docker,devops
+git,outils
+linux,systeme
+machine learning,ia
+deep learning,ia
+nlp,ia
+pandas,data
+numpy,data
+scikit-learn,ia
+tensorflow,ia
+pytorch,ia
+spacy,nlp
+streamlit,web
+fastapi,web
+spring boot,framework
+mysql,base de donnees
+postgresql,base de donnees
+mongodb,base de donnees
+power bi,data
+excel,data
